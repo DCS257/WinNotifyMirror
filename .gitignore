@@ -1,0 +1,19 @@
+# Generado por Install-Autostart.ps1 (contiene la ruta absoluta de esta maquina).
+# No se versiona: se regenera al ejecutar el instalador.
+Start-Hidden.vbs
+
+# Datos de ejecucion (por si se copian junto al codigo). Lo normal es que vivan
+# en %APPDATA%\WinNotifyMirror, fuera del repositorio.
+config.json
+mirror.log
+mirror.log.*
+
+# Artefactos de Windows
+*.lnk
+*.bak
+*.tmp
+*.orig
+
+# Editores
+.vscode/
+.idea/
